@@ -1,0 +1,13 @@
+# Cholangiocarcinoma Biomarker Discovery (DESeq2 Workflow)
+
+Reproducible RNA-seq differential expression pipeline using `DESeq2` and `ggplot2` (following the `airway` benchmark workflow), prepared alongside TCGA-CHOL clinical assets.
+
+## Repository Structure
+- `scripts/01_deseq2_airway.R`: DESeq2 analysis and volcano plot generation
+- `results/deseq2_results.csv`: Filtered DESeq2 results table (18,018 genes; 528 up, 483 down)
+- `figures/volcano_plot.png`: Volcano plot (`padj < 0.05`, `|log2FoldChange| > 1`)
+- `data/`: Clinical archive (`clinical.project-tcga-chol.2026-12-26.tar`) kept locally for future survival analysis
+
+## Run
+```r
+source("scripts/01_deseq2_airway.R")
