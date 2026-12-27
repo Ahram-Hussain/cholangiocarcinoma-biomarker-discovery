@@ -25,17 +25,13 @@ Cholangiocarcinoma (CHOL) is an aggressive biliary tract malignancy with limited
 Top statistical hit in the current run: `ENSG00000152583` (`log2FoldChange` ~ 4.57, `padj` ~ 4.00e-132).
 
 ## Reproducibility
-Required R packages: `DESeq2`, `ggplot2`, `dplyr`, `tibble`, `airway` (planned survival extension: `survival`, `survminer`).
-
-Steps to reproduce:
-1. Clone or open `cholangiocarcinoma-biomarker-discovery`.
-2. Run `scripts/01_deseq2_airway.R` to regenerate `deseq2_results.csv` and `volcano_plot.png`.
-3. Add `scripts/02_survival.R` once `TCGA-CHOL` clinical fields are extracted and matched.
-4. ## Reproducibility
 This workflow can be reproduced using **Conda** or directly in **R / RStudio**.
 
 ### Option 1: Conda (Recommended)
 ```bash
+conda env create -f environment.yml
+conda activate chol-deseq2
+bash run_all.sh 
 conda env create -f environment.yml
 conda activate chol-deseq2
 bash run_all.sh
