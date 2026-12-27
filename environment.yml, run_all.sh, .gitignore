@@ -1,0 +1,8 @@
+## Reproducibility
+This workflow can be reproduced using **Conda** or directly in **R / RStudio**.
+
+### Option 1: Conda (Recommended)
+```bash
+conda env create -f environment.yml
+conda activate chol-deseq2
+bash run_all.sh
