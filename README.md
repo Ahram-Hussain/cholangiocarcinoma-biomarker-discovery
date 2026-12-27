@@ -31,4 +31,4 @@ This workflow can be reproduced using **Conda** or directly in **R / RStudio**.
 ```bash
 conda env create -f environment.yml
 conda activate chol-deseq2
-bash run_all.sh 
+bash run_all.sh
