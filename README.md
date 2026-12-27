@@ -31,6 +31,14 @@ Steps to reproduce:
 1. Clone or open `cholangiocarcinoma-biomarker-discovery`.
 2. Run `scripts/01_deseq2_airway.R` to regenerate `deseq2_results.csv` and `volcano_plot.png`.
 3. Add `scripts/02_survival.R` once `TCGA-CHOL` clinical fields are extracted and matched.
+4. ## Reproducibility
+This workflow can be reproduced using **Conda** or directly in **R / RStudio**.
+
+### Option 1: Conda (Recommended)
+```bash
+conda env create -f environment.yml
+conda activate chol-deseq2
+bash run_all.sh
 
 ## Author
 Ahram Hussain — MS Medical Laboratory Sciences (MS-MLS), transcriptomics and bioinformatics portfolio.
