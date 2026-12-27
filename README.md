@@ -32,10 +32,3 @@ This workflow can be reproduced using **Conda** or directly in **R / RStudio**.
 conda env create -f environment.yml
 conda activate chol-deseq2
 bash run_all.sh 
-conda env create -f environment.yml
-conda activate chol-deseq2
-bash run_all.sh
-
-## Author
-Ahram Hussain — MS Medical Laboratory Sciences (MS-MLS), transcriptomics and bioinformatics portfolio.
-GitHub: @Ahram-Hussain
